@@ -2,6 +2,7 @@
 
 Writes one vivid sentence (max 180 chars) naming the single best
 real-world upgrade turning instant noodles into a restaurant-grade bowl.
+The ice-water shock is a real ramen-shop method for restoring noodle chew.
 Standard library only.
 """
 
@@ -14,6 +15,7 @@ ENTRY = (
 
 
 def main() -> None:
+    # Output directory: /output by default, overridable via MAKEFUN_OUTPUT_DIR.
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     path = os.path.join(out_dir, "entry.txt")
